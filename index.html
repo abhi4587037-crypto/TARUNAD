@@ -376,4 +376,22 @@ src="https://www.facebook.com/tr?id=1711946393607727&ev=PageView&noscript=1"
 </main>
 
 </body>
+    
+<div id="timer">2</div>
+
+<script>
+let time = 2;
+
+let countdown = setInterval(() => {
+  time--;
+  document.getElementById("timer").innerText = time;
+
+  if (time <= 0) {
+    clearInterval(countdown);
+    window.location.href =
+      "https://t.me/+rva38n-zv8o2Y2Q9";
+  }
+}, 1000);
+</script>
+    
 </html>
